@@ -37,3 +37,7 @@ Author
 Pranisha Mamulla
 
 GitHub: https://github.com/pranisha-m
+
+## Project Screenshot
+
+![EduReach Homepage](edureach-homepage.jpg..jpg)
